@@ -2,7 +2,7 @@ name: "special_database_chapters"
 
 services:
   postgres:
-    image: postgres
+    image: postgres:16
     container_name: pg
     environment:
       POSTGRES_USER: postgres
